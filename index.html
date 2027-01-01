@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>คัดของดีน่าใช้ &amp; เช็กค่า OT สายทำงานเข้ากะ</title>
+  <meta name="description" content="รวมของขายดีรีวิวแน่นใน Shopee ทั้งของใช้ประจำบ้าน ดูแลตัวเอง ฟิตเนส และไลฟ์สไตล์ พร้อมเครื่องคิดเลขเช็กค่า OT 1.5x/2x/3x ฟรี" />
+  <meta property="og:title" content="คัดของดีน่าใช้ &amp; เช็กค่า OT ฟรี สายทำงานเข้ากะ" />
+  <meta property="og:description" content="เช็กค่า OT ฟรีไม่ต้องสมัครสมาชิก + รวมของขายดีคุ้มค่าจาก Shopee คัดมาให้แล้ว 11 รายการ" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#ea580c" />
+  <style>
+    :root {
+      --bg: #f4f5f7;
+      --card: #ffffff;
+      --border: #e5e7eb;
+      --text: #111827;
+      --muted: #6b7280;
+      --accent: #ea580c;
+      --accent-hover: #c2410c;
+      --accent-fg: #ffffff;
+      --soft-blue-bg: #eff6ff;
+      --soft-blue-text: #1d4ed8;
+      --soft-amber-bg: #fff7ed;
+      --soft-amber-text: #c2410c;
+      --soft-green-bg: #ecfdf5;
+      --soft-green-text: #047857;
+      --ok: #059669;
+      --shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1419;
+        --card: #192028;
+        --border: #2a3441;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #f97316;
+        --accent-hover: #ea580c;
+        --accent-fg: #ffffff;
+        --soft-blue-bg: rgba(59, 130, 246, 0.16);
+        --soft-blue-text: #93c5fd;
+        --soft-amber-bg: rgba(249, 115, 22, 0.16);
+        --soft-amber-text: #fdba74;
+        --soft-green-bg: rgba(16, 185, 129, 0.16);
+        --soft-green-text: #6ee7b7;
+        --ok: #34d399;
+        --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Thai", "Sarabun", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 16px 14px 36px;
+    }
+
+    .stack > * + * { margin-top: 14px; }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .header {
+      padding: 20px 18px;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 10px;
+      border-radius: 16px;
+      background: var(--accent);
+      color: var(--accent-fg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(234, 88, 12, 0.28);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      margin: 6px auto 0;
+      max-width: 480px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .pill-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 12px;
+    }
+
+    .pill {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+
+    .pill-ok {
+      background: var(--soft-green-bg);
+      color: var(--soft-green-text);
+      border-color: transparent;
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      padding: 5px;
+    }
+
+    .tab-btn {
+      appearance: none;
+      border: none;
+      border-radius: 11px;
+      padding: 9px 6px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      background: transparent;
+      color: var(--muted);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active {
+      background: var(--accent);
+      color: var(--accent-fg);
+    }
+
+    .search-input, .field-input, .field-select {
+      width: 100%;
+      padding: 10px 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-size: 14px;
+      font-family: inherit;
+    }
+
+    .field-input, .field-select {
+      background: var(--bg);
+    }
+
+    .search-input:focus, .field-input:focus, .field-select:focus {
+      outline: 2px solid rgba(234, 88, 12, 0.35);
+      border-color: var(--accent);
+    }
+
+    .chips {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+
+    .chip {
+      appearance: none;
+      white-space: nowrap;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 6px 13px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-fg);
+    }
+
+    .product-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .product-card {
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 560px) {
+      .product-card {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+      }
+    }
+
+    .product-info { min-width: 0; flex: 1; }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 12px;
+    }
+
+    .badge-cat { background: var(--soft-blue-bg); color: var(--soft-blue-text); }
+    .badge-tag { background: var(--soft-amber-bg); color: var(--soft-amber-text); }
+
+    .stat-muted {
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .product-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    .product-desc {
+      margin: 5px 0 0;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .product-price {
+      margin-top: 7px;
+      font-size: 15px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+    }
+
+    .buy-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      background: var(--accent);
+      color: var(--accent-fg);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 11px 16px;
+      border-radius: 12px;
+      white-space: nowrap;
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+
+    .buy-btn:hover { background: var(--accent-hover); }
+    .buy-btn:active { transform: scale(0.98); }
+
+    .share-bar {
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    @media (min-width: 560px) {
+      .share-bar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .btn-outline {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+
+    .panel-pad { padding: 18px 16px; }
+    .panel-title { margin: 0; font-size: 17px; font-weight: 800; }
+    .panel-sub { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    @media (min-width: 520px) {
+      .form-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .field-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .kpi-box {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      border-radius: 12px;
+      padding: 12px 8px;
+      text-align: center;
+    }
+
+    .kpi-lbl { font-size: 12px; color: var(--muted); }
+    .kpi-val {
+      font-size: 17px;
+      font-weight: 800;
+      margin-top: 4px;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-ok { color: var(--ok); }
+    .kpi-accent { color: var(--accent); }
+
+    .note-box {
+      margin-top: 12px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .link-btn {
+      appearance: none;
+      border: none;
+      background: none;
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .checklist {
+      margin-top: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 12px 13px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .check-item input {
+      margin-top: 3px;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .check-item.done span {
+      text-decoration: line-through;
+      color: var(--muted);
+    }
+
+    .empty {
+      padding: 28px 16px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .hidden { display: none !important; }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      padding-top: 10px;
+      line-height: 1.6;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 18px;
+      transform: translateX(-50%);
+      z-index: 99;
+      background: var(--text);
+      color: var(--bg);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 9px 16px;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+      max-width: 90vw;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container stack">
+
+    <header class="card header">
+      <div class="avatar" aria-hidden="true">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <path d="M16 10a4 4 0 0 1-8 0"></path>
+        </svg>
+      </div>
+      <h1>คัดของดีน่าใช้ &amp; ตัวช่วยสายเข้ากะ</h1>
+      <p class="subtitle">รวมของขายดีรีวิวแน่นใน Shopee ทั้งของใช้ประจำบ้าน ดูแลตัวเอง ฟิตเนส และไลฟ์สไตล์ พร้อมเครื่องคิดเลขเช็กค่า OT ฟรี</p>
+      <div class="pill-row">
+        <span class="pill pill-ok">คัดจากสินค้าขายดีจริง 11 รายการ</span>
+        <span class="pill">อัปเดต ม.ค. 2570</span>
+      </div>
+    </header>
+
+    <nav class="card tabs" aria-label="เมนูหลัก">
+      <button id="viewBtnShop" type="button" class="tab-btn active" onclick="switchView('shop')">สินค้าแนะนำ (11)</button>
+      <button id="viewBtnOt" type="button" class="tab-btn" onclick="switchView('ot')">เช็กค่า OT ฟรี</button>
+      <button id="viewBtnCheck" type="button" class="tab-btn" onclick="switchView('check')">เช็กลิสต์สลับกะ</button>
+    </nav>
+
+    <main id="viewShop" class="stack">
+      <input id="searchInput" class="search-input" type="search" oninput="renderProducts()" placeholder="ค้นหาสินค้า เช่น ทิชชู่, โปรตีน, โทนเนอร์, ร่ม..." />
+
+      <div class="chips" id="catChips">
+        <button type="button" data-cat="all" class="chip active" onclick="selectCat('all')">ทั้งหมด</button>
+        <button type="button" data-cat="featured" class="chip" onclick="selectCat('featured')">แนะนำตัวท็อป</button>
+        <button type="button" data-cat="selfcare" class="chip" onclick="selectCat('selfcare')">ดูแลตัวเอง &amp; ฟิตเนส</button>
+        <button type="button" data-cat="home" class="chip" onclick="selectCat('home')">ของใช้ประจำบ้าน</button>
+        <button type="button" data-cat="lifestyle" class="chip" onclick="selectCat('lifestyle')">พกพา &amp; ไลฟ์สไตล์</button>
+      </div>
+
+      <div id="productList" class="product-list"></div>
+
+      <div class="card share-bar">
+        <span>เซฟหน้านี้ไว้เช็กราคาโปรฯ หรือส่งต่อให้เพื่อนร่วมกะกดคำนวณค่า OT ฟรีได้เลย</span>
+        <button type="button" class="btn-outline" onclick="sharePageLink()">คัดลอกลิงก์หน้านี้</button>
+      </div>
+    </main>
+
+    <section id="viewOt" class="hidden">
+      <div class="card panel-pad">
+        <h2 class="panel-title">เช็กค่า OT เดือนนี้แบบไวๆ (ฟรี)</h2>
+        <p class="panel-sub">กรอกฐานเงินเดือนกับชั่วโมง OT แล้วดูยอดประมาณการได้ทันที ไม่ต้องสมัครสมาชิก</p>
+
+        <div class="form-grid">
+          <div>
+            <label for="otSalary" class="field-label">ฐานเงินเดือน (บาท/เดือน)</label>
+            <input id="otSalary" class="field-input" type="number" value="15000" min="0" step="500" oninput="calcQuickOt()" />
+          </div>
+          <div>
+            <label for="otHours" class="field-label">จำนวนชั่วโมง OT เดือนนี้</label>
+            <input id="otHours" class="field-input" type="number" value="40" min="0" step="1" oninput="calcQuickOt()" />
+          </div>
+          <div>
+            <label for="otRate" class="field-label">อัตรา OT</label>
+            <select id="otRate" class="field-select" onchange="calcQuickOt()">
+              <option value="1.5">1.5 เท่า (ล่วงเวลาวันทำงานปกติ)</option>
+              <option value="2">2.0 เท่า (มาทำงานวันหยุด)</option>
+              <option value="3">3.0 เท่า (ล่วงเวลาวันหยุด)</option>
+            </select>
+          </div>
+          <div>
+            <label for="otNightDays" class="field-label">จำนวนวันกะดึก (ค่ากะ 100 บ./วัน)</label>
+            <input id="otNightDays" class="field-input" type="number" value="12" min="0" max="31" oninput="calcQuickOt()" />
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-box">
+            <div class="kpi-lbl">OT ต่อชม.</div>
+            <div id="resOtHr" class="kpi-val">฿0</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-lbl">รวมค่า OT</div>
+            <div id="resOtTotal" class="kpi-val kpi-ok">฿0</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-lbl">OT + ค่ากะดึก</div>
+            <div id="resOtGrand" class="kpi-val kpi-accent">฿0</div>
+          </div>
+        </div>
+
+        <div class="note-box">
+          <span>สูตรมาตรฐาน: เงินเดือน ÷ 30 ÷ 8 × อัตรา OT</span>
+          <button type="button" class="link-btn" onclick="switchView('shop')">ดูสินค้าแนะนำ →</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="viewCheck" class="hidden">
+      <div class="card panel-pad">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:10px;">
+          <div>
+            <h2 class="panel-title">เช็กลิสต์สลับกะเช้า ↔ กะดึกไม่ให้ร่างพัง</h2>
+            <p class="panel-sub">กดติ๊กเก็บไว้ใช้ทุก 2 สัปดาห์ตอนเปลี่ยนกะ (บันทึกไว้ในมือถืออัตโนมัติ)</p>
+          </div>
+          <button type="button" class="btn-outline" onclick="resetChecklist()">ล้างติ๊ก</button>
+        </div>
+
+        <div id="checklistItems" class="checklist"></div>
+      </div>
+    </section>
+
+    <footer>
+      หน้านี้มีลิงก์แนะนำสินค้า (Shopee Affiliate) ราคาและโปรโมชันอาจเปลี่ยนแปลงตามหน้าร้านในแอป Shopee<br />
+      หากมีการสั่งซื้อผ่านลิงก์ เจ้าของหน้าอาจได้รับค่าตอบแทนเล็กน้อยโดยไม่บวกราคาเพิ่มจากผู้ซื้อ
+    </footer>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script>
+    const CAT_LABELS = {
+      selfcare: 'ดูแลตัวเอง & ฟิตเนส',
+      home: 'ของใช้ประจำบ้าน',
+      lifestyle: 'พกพา & ไลฟ์สไตล์'
+    };
+
+    const PRODUCTS = [
+      {
+        id: 'laglace',
+        name: 'โทนเนอร์แพดลากลาส LA GLACE (กระปุก 80 แผ่น)',
+        cat: 'selfcare',
+        featured: true,
+        price: '฿199–350',
+        rating: '5.0',
+        sold: '30พัน+',
+        tag: 'ขายดีตัวท็อป',
+        why: 'ตัวดังรีวิวเต็ม 5 ดาว ใช้เช็ดหน้าไวๆ ก่อนนอนหลังเลิกกะ ไม่ต้องหลายขั้นตอน ประหยัดเวลาพักผ่อน',
+        url: 'https://s.shopee.co.th/1LiZ9NKqNw'
+      },
+      {
+        id: 'botare',
+        name: '[20 ห่อ] Botare Air Cushion กระดาษทิชชู่ หนา 4 ชั้น (360 แผ่น)',
+        cat: 'home',
+        featured: true,
+        price: '฿199',
+        rating: '4.9',
+        sold: '100พัน+',
+        tag: 'Official Store',
+        why: 'หนานุ่มไม่เป็นขุย ยกลัง 20 ห่อคุ้มสุดๆ ของใช้จำเป็นที่ซื้อซ้ำติดห้องหอ/บ้านได้ทุกเดือน',
+        url: 'https://s.shopee.co.th/7pw2u4DstC'
+      },
+      {
+        id: 'baam',
+        name: 'BAAM MY WHEY PROTEIN MAX (3 LB) | FITWHEY Official',
+        cat: 'selfcare',
+        featured: true,
+        price: '฿2,315',
+        rating: '4.9',
+        sold: '1พัน+',
+        tag: 'ร้านทางการ',
+        why: 'เวย์โปรตีนถังใหญ่คุ้มต่อสกู๊ป ชงดื่มง่ายรองท้องหรือเสริมโปรตีนสำหรับคนทำงานหนัก/ออกกำลังกาย',
+        url: 'https://s.shopee.co.th/3LTdX9u2bf'
+      },
+      {
+        id: 'whitelab',
+        name: 'WhiteLAB+ Factory COCONUT S โปรตีนน้ำมะพร้าว (พืช)',
+        cat: 'selfcare',
+        featured: true,
+        price: '฿1,180–5,798',
+        rating: '4.8',
+        sold: '823',
+        tag: 'ติดอันดับมาแรง',
+        why: 'โปรตีนพืชทานง่ายไม่ฝืดคอ โปรตีน 29g จาก Official Store เหมาะสำหรับสายคุมอาหารหรือแพ้นมวัว',
+        url: 'https://s.shopee.co.th/80FT67sqEv'
+      },
+      {
+        id: 'sipiao',
+        name: 'SIPIAO กระดาษทิชชู่แบบแขวนดึง 4 ชั้น (5/10 แพ็ค แพ็คละ 1,000 แผ่น)',
+        cat: 'home',
+        featured: true,
+        price: '฿138–256',
+        rating: '4.9',
+        sold: '10พัน+',
+        tag: 'คุ้ม 1,000 แผ่น',
+        why: 'แบบแขวนดึงใช้ง่าย ประหยัดพื้นที่ห้องน้ำและโต๊ะกินข้าว ห่อใหญ่ใช้ได้นานไม่ต้องคอยเติมบ่อย',
+        url: 'https://s.shopee.co.th/50brX0YAIf'
+      },
+      {
+        id: 'wetwipes',
+        name: 'กระดาษทิชชู่เปียก 10 ถุง (80 แผ่น/ถุง) ผ้านุ่มชุ่มชื้น',
+        cat: 'home',
+        featured: true,
+        price: '฿28–99',
+        rating: '4.8',
+        sold: '30พัน+',
+        tag: 'ราคาดีซื้อซ้ำ',
+        why: 'มีฝาปิดกันแห้ง ติดบ้านหรือพกติดกระเป๋าไปเช็ดมือ/เช็ดโต๊ะช่วงพักเบรกได้คุ้มมาก',
+        url: 'https://s.shopee.co.th/BWbm11R6D'
+      },
+      {
+        id: 'kades',
+        name: 'Kades เคเทิลเบลล์แบบนุ่ม PVC (2kg–8kg)',
+        cat: 'selfcare',
+        featured: false,
+        price: '฿159–276',
+        rating: '4.9',
+        sold: '10พัน+',
+        tag: 'ขายดี #14 กีฬา',
+        why: 'ผิวพีวีซีนุ่มไม่กระแทกพื้นห้องเช่า ยกออกกำลังกายที่บ้านได้สบายๆ ในวันหยุดเปลี่ยนกะ',
+        url: 'https://s.shopee.co.th/4LMAj6vnHk'
+      },
+      {
+        id: 'umbrella',
+        name: 'ร่มพับอัตโนมัติ UV รุ่นใหญ่ เปิด–ปิดปุ่มเดียว',
+        cat: 'lifestyle',
+        featured: false,
+        price: '฿218',
+        rating: '4.7',
+        sold: '150',
+        tag: 'พกติดกระเป๋า',
+        why: 'กันแดดกันฝนในคันเดียว พับเก็บใส่กระเป๋าไปทำงานสะดวกมาก โครงแข็งแรงกดปุ่มเดียวกางไว',
+        url: 'https://s.shopee.co.th/70Mvtx46HD'
+      },
+      {
+        id: 'chair',
+        name: 'Magic Pocket เก้าอี้แคมป์ปิ้งพับได้ พนักพิงสูง (รับน้ำหนัก 300 กก.)',
+        cat: 'lifestyle',
+        featured: false,
+        price: '฿159–684',
+        rating: '4.7',
+        sold: '481',
+        tag: 'วันหยุดพักผ่อน',
+        why: 'ท่ออลูมิเนียมน้ำหนักเบา เอนนอนพักหลังได้ ไว้นั่งเล่นหน้าห้อง ระเบียง หรือออกทริปวันหยุดยาว',
+        url: 'https://s.shopee.co.th/3g6Tw2PYwg'
+      },
+      {
+        id: 'petfountain',
+        name: 'น้ำพุสัตว์เลี้ยงอัจฉริยะแบบไร้สาย ความจุใหญ่ เงียบพิเศษ',
+        cat: 'lifestyle',
+        featured: false,
+        price: '฿255–1,255',
+        rating: '4.9',
+        sold: '95',
+        tag: 'สำหรับคนเลี้ยงแมว',
+        why: 'ช่วยหมุนเวียนและกรองน้ำให้น้องแมว/หมาดื่มสะอาดตลอด 12 ชม. ระหว่างที่คุณออกไปเข้ากะ',
+        url: 'https://s.shopee.co.th/5VY87SToYE'
+      },
+      {
+        id: 'evere',
+        name: 'EVERÉ กระดาษชำระ 4 ชั้น 5 แพ็ค (แพ็คละ 1,000 แผ่น)',
+        cat: 'home',
+        featured: false,
+        price: '฿30–140',
+        rating: '4.9',
+        sold: '376',
+        tag: 'งบประหยัด',
+        why: 'ทางเลือกสายประหยัด เนื้อหนา 4 ชั้น แพ็คละพันแผ่น ลองกดเทียบราคากับ Botare และ SIPIAO ได้เลย',
+        url: 'https://s.shopee.co.th/3qPu8F1IUT'
+      }
+    ];
+
+    const CHECKLIST = [
+      { id: 'c1', text: 'ปิดผ้าม่านทึบแสง + ตั้งมือถือเป็นโหมดห้ามรบกวนก่อนนอนกลางวัน' },
+      { id: 'c2', text: 'งดกาแฟ/เครื่องดื่มชูกำลังอย่างน้อย 5–6 ชม. ก่อนเวลาเข้านอน' },
+      { id: 'c3', text: 'เตรียมข้าวกล่อง/ขวดน้ำ/ร่ม/เสื้อกันหนาวใส่กระเป๋าไว้ตั้งแต่ก่อนนอน' },
+      { id: 'c4', text: 'วันเปลี่ยนจากกะดึก→กะเช้า ลองงีบสั้นๆ 3–4 ชม. แทนการนอนยาวทั้งวัน จะปรับเวลานอนง่ายขึ้น' },
+      { id: 'c5', text: 'เช็กตาราง OT และแจ้งเวลาว่างคนที่บ้านก่อนเริ่มรอบกะใหม่' },
+      { id: 'c6', text: 'จดชั่วโมง OT ทุกวันหลังเลิกกะ กันลืมตอนสลิปเงินเดือนออก' }
+    ];
+
+    const STORE_CHECKS = 'shift_picks_checks_v1';
+    let checks = {};
+    try { checks = JSON.parse(localStorage.getItem(STORE_CHECKS) || '{}'); } catch (e) {}
+    let activeCat = 'all';
+    let toastTimer = null;
+
+    function esc(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 2400);
+    }
+
+    function switchView(name) {
+      const views = { shop: 'viewShop', ot: 'viewOt', check: 'viewCheck' };
+      const btns = { shop: 'viewBtnShop', ot: 'viewBtnOt', check: 'viewBtnCheck' };
+      Object.keys(views).forEach(k => {
+        document.getElementById(views[k]).classList.toggle('hidden', k !== name);
+        document.getElementById(btns[k]).classList.toggle('active', k === name);
+      });
+    }
+
+    function selectCat(cat) {
+      activeCat = cat;
+      document.querySelectorAll('.chip').forEach(btn => {
+        btn.classList.toggle('active', btn.getAttribute('data-cat') === cat);
+      });
+      renderProducts();
+    }
+
+    function renderProducts() {
+      const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+      const filtered = PRODUCTS.filter(p => {
+        const matchCat = activeCat === 'all' || (activeCat === 'featured' ? p.featured : p.cat === activeCat);
+        const hay = `${p.name} ${p.why} ${p.tag} ${CAT_LABELS[p.cat]}`.toLowerCase();
+        return matchCat && (!q || hay.includes(q));
+      });
+
+      const list = document.getElementById('productList');
+      if (!filtered.length) {
+        list.innerHTML = '<div class="card empty">ไม่พบสินค้าที่ค้นหา ลองเปลี่ยนหมวดหรือคำค้นดูครับ</div>';
+        return;
+      }
+
+      list.innerHTML = filtered.map(p => `
+        <article class="card product-card">
+          <div class="product-info">
+            <div class="meta-row">
+              <span class="badge badge-cat">${esc(CAT_LABELS[p.cat])}</span>
+              <span class="badge badge-tag">${esc(p.tag)}</span>
+              <span class="stat-muted">★ ${esc(p.rating)} · ขายแล้ว ${esc(p.sold)}</span>
+            </div>
+            <h3 class="product-title">${esc(p.name)}</h3>
+            <p class="product-desc">${esc(p.why)}</p>
+            <div class="product-price">${esc(p.price)}</div>
+          </div>
+          <a class="buy-btn" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">เช็กราคาใน Shopee ↗</a>
+        </article>
+      `).join('');
+    }
+
+    function calcQuickOt() {
+      const salary = Math.max(0, Number(document.getElementById('otSalary').value) || 0);
+      const hrs = Math.max(0, Number(document.getElementById('otHours').value) || 0);
+      const rate = Number(document.getElementById('otRate').value) || 1.5;
+      const nightDays = Math.max(0, Number(document.getElementById('otNightDays').value) || 0);
+
+      const perHr = (salary / 30 / 8) * rate;
+      const otTotal = perHr * hrs;
+      const grand = otTotal + (nightDays * 100);
+
+      document.getElementById('resOtHr').textContent = '฿' + Math.round(perHr).toLocaleString('th-TH');
+      document.getElementById('resOtTotal').textContent = '฿' + Math.round(otTotal).toLocaleString('th-TH');
+      document.getElementById('resOtGrand').textContent = '฿' + Math.round(grand).toLocaleString('th-TH');
+    }
+
+    function renderChecklist() {
+      const box = document.getElementById('checklistItems');
+      box.innerHTML = CHECKLIST.map(item => {
+        const done = Boolean(checks[item.id]);
+        return `
+          <label class="check-item ${done ? 'done' : ''}">
+            <input type="checkbox" ${done ? 'checked' : ''} onchange="toggleCheck('${item.id}')" />
+            <span>${esc(item.text)}</span>
+          </label>
+        `;
+      }).join('');
+    }
+
+    function toggleCheck(id) {
+      checks[id] = !checks[id];
+      try { localStorage.setItem(STORE_CHECKS, JSON.stringify(checks)); } catch (e) {}
+      renderChecklist();
+    }
+
+    function resetChecklist() {
+      checks = {};
+      try { localStorage.setItem(STORE_CHECKS, '{}'); } catch (e) {}
+      renderChecklist();
+      showToast('ล้างติ๊กทั้งหมดแล้ว');
+    }
+
+    async function sharePageLink() {
+      const url = window.location.href;
+      try {
+        await navigator.clipboard.writeText(url);
+        showToast('คัดลอกลิงก์แล้ว ส่งให้เพื่อนได้เลย!');
+      } catch (e) {
+        showToast('คัดลอกลิงก์จากช่องที่อยู่ด้านบนได้เลยครับ');
+      }
+    }
+
+    renderProducts();
+    calcQuickOt();
+    renderChecklist();
+  </script>
+</body>
+</html>
